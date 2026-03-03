@@ -1,4 +1,4 @@
-# FeedforwardNN Study
+# Feed Forward Neural Network Study
 
 This project explores the behavior and limitations of feedforward neural networks when applied to the EMNIST Letters classification task, with a particular focus on how model width and depth affect performance, generalization, and interpolation capacity. It was developed in the context of the course of Deep Learning. 
 
